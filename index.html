@@ -53,7 +53,7 @@
                 type="text"
                 name="amount"
                 id="amount"
-                placeholder="0.00"
+                placeholder="$0.00"
                 required
               />
             </fieldset>
@@ -66,12 +66,13 @@
           <header>
             <p>
               My requests <i>&bullet;</i>
-              <span>0 expenses</span>
+              <span id="expenses_number">0 expenses</span>
             </p>
-            <h2><small>$</small>0.00</h2>
+            <h2><small>$</small><span id="total">0.00</span></h2>
           </header>
 
           <ul>
+            <!--
             <li class="expense">
               <img src="./img/food.svg" alt="Expense type icon" />
 
@@ -83,10 +84,11 @@
               <span class="expense-amount"><small>$</small>1,420.57</span>
 
               <img src="./img/remove.svg" alt="remove" class="remove-icon" />
-            </li>
+            </li> -->
           </ul>
         </aside>
       </section>
     </main>
+    <script src="scripts.js"></script>
   </body>
 </html>
